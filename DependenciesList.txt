@@ -1,0 +1,9 @@
+
+| Название | Команда | Краткое описание |
+| :--- | :--- | :--- |
+| **Зависимости (установка)** | `npm install -D @playwright/test @types/node typescript dotenv` | Установка фреймворка, типов Node.js, компилятора TS и работы с `.env` |
+| **Запуск всех тестов** | `npx playwright test` | Обычный прогон всех тестов |
+| **Запуск через npm-скрипт** | `npm run test:smoke` | Запуск тестов по тегу через скрипт в `package.json` |
+| **Запуск по тегу (без скрипта)** | `npx playwright test --grep "@smoke"` | Фильтрация по тегу напрямую в PowerShell (кавычки обязательны) |
+| **Дебаг и консоль локаторов** | `npx playwright test --debug` | Пошаговая отладка в Playwright Inspector и проверка локаторов в DevTools |
+| **HTML-отчёт Playwright** | `npx playwright show-report` | Открытие последнего сгенерированного отчёта в браузере |
