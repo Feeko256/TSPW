@@ -3,22 +3,21 @@
     "target": "ES2022",
     "module": "commonjs",
     "strict": true,
-    "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "resolveJsonModule": true,
     "noEmit": true,
     "types": ["node"],
-  /*  "paths": {
-      "@pages/*": ["pages/*"],
-      "@fixtures/*": ["fixtures/*"],
-      "@utils/*": ["utils/*"]
-    }*/
+    "paths": {
+      "@pages/*": ["./src/pages/*"],
+      "@fixtures/*": ["./src/fixtures/*"],
+      "@steps/*": ["./src/steps/*"],
+      "@utils/*": ["./src/utils/*"],
+      "@test/*": ["./src/tests/*"]
+    }
   },
   "include": [
-    "tests/**/*.ts",
-    "pages/**/*.ts",
-    "fixtures/**/*.ts",
+    "src/**/*.ts",
     "playwright.config.ts"
   ],
   "exclude": [
