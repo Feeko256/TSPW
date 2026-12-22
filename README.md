@@ -4,7 +4,7 @@
 
 ## Установка и запуск
 
-* **Установка зависимостей:** `npm install`
+* **Установка зависимостей:** `npm install -D @playwright/test @types/node typescript dotenv`
 * **Запуск всех тестов:** `npx playwright test`
 * **Запуск smoke-тестов:** `npx playwright test --grep "@smoke"`
 * **Режим отладки:** `npx playwright test --debug`
