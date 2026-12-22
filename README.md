@@ -1,4 +1,4 @@
-# TSPW — Playwright + TypeScript
+# TSPW - Playwright + TypeScript
 
 Фреймворк автотестирования на базе **Playwright** и **TypeScript** (Page Object + Steps + Fixtures).
 
@@ -12,7 +12,7 @@
 
 ## Структура
 
-* `src/pages` — локаторы страниц (Page Object)
-* `src/steps` — бизнес-шаги сценариев
-* `src/fixtures` — фикстуры и инициализация зависимостей
-* `src/tests` — тест-кейсы
+* `src/pages` - локаторы страниц (Page Object)
+* `src/steps` - бизнес-шаги сценариев
+* `src/fixtures` - фикстуры и инициализация зависимостей
+* `src/tests` - тест-кейсы
