@@ -11,7 +11,7 @@ export class CommonSteps {
 
   async ОткрытьПрактику(paracticeName: string) {
     await test.step(`Открываю практику '${paracticeName}'`, async () => {
-      const openBtn = this.page
+      /*const openBtn = this.page
         .locator('xpath=//*[@class="qa-grid"]/*')
         .filter({
           has: this.page.getByRole("heading", {
@@ -19,10 +19,12 @@ export class CommonSteps {
             exact: true,
           }),
         })
-        .getByRole("link", { name: "open site" });
+        .getByRole("link", { name: "open site" });*/
 
-      await openBtn.waitFor({ state: "visible" });
-      await openBtn.click();
+        await this.page.locator(`//article[.//*[. = '${paracticeName}']]//a`).click();
+
+     // await openBtn.waitFor({ state: "visible" });
+      //await openBtn.click();
     });
   }
 }
