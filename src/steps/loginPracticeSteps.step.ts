@@ -1,3 +1,6 @@
+import dotenv from "dotenv";
+dotenv.config();
+
 import { expect, test } from "@playwright/test";
 import { Pages } from "@fixtures/pages.fixture";
 import { CommonSteps } from "./commonSteps.step";
@@ -14,4 +17,20 @@ export class LoginPracticeSteps {
     });
   }
 
+  async Авторизация() {
+    await test.step(`Авторизуйюсь на странице '${this.pages.ПрактикаЛогинСтраница.name}'`, async () => {
+      await test.step("Ввожу логин", async () => {
+        await this.pages.ПрактикаЛогинСтраница.passwordField.fill(
+          process.env.EMAIL!,
+        );
+      });
+      await test.step("Ввожу пароль", async () => {
+        await this.pages.ПрактикаЛогинСтраница.passwordField.fill(
+          process.env.PASSWORD!,
+        );
+      });
+      await this.pages.ПрактикаЛогинСтраница.signButton.click();
+      await expect(this.pages.ПрактикаЛогинСтраница.success.isVisible());
+    });
+  }
 }
